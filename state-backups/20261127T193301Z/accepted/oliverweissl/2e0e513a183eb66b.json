@@ -1,0 +1,24 @@
+{
+  "format": "rah/build/1",
+  "tool": "riemann-at-home 1.1.0",
+  "archive_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "build_folder": "/opt/riemann-at-home/lean",
+  "build_id": "2e0e513a183eb66b",
+  "machine": {
+    "os": "Linux 6.8.0-136-generic",
+    "arch": "x86_64",
+    "cpu": "AMD EPYC 9354P 32-Core Processor",
+    "cores": 64
+  },
+  "started": "2026-11-27T19:08:43Z",
+  "recorded": "2026-11-27T19:28:00Z",
+  "busy_seconds": 748,
+  "modules_compiled": 2382,
+  "bitmap_b64": "H4sIAAAAAAACA+2bT0gUURzHf/PHaRTdHSpkxaCxf0oQiBAUCA7lQShoo0t0yUtEUF0iOpT6svDQoTx2qbZDh7p26BDh1LE/REF1KNAgCOqQoaG47r7eezMrM7uu7vqHEr8f8O2+eW/e39+feb8diUDF6KvQphbLeTJhYVfdaXJXvsOO0ku1FdzGVnwg5jzfAAAAAAAAAAAAAAAAAAAAAAAAxHH+14FdN8TYTH0dzhysEUxoMgAAAAAAAACsZ+zlnRxdrCAA6wxGTtF/+FTKdGKRKGmv+PM1LDFYZTzl/Lp1YlH/5sT8GhMXhLhuLJZ+6RJbZS2vIMwpIs2d32N6zrtEc3HvlhPWPqu36ZU6YvBv2VGDNQAAAAAAAGDdsIGmuWBAJnwrGxNptkuVXAk/xXHvDT95STvVfu3FMXpPGX7v1shoF+eimMm7NlbRXe3+0x03j+sn316wpnhXdjSX5zyXzXHeQMN5HmNKJsnIETRyoNSCU6q9GlGVOpn0mAuesgtH6voykeTyASEWOUu7mWhrda7LmB/MfYBP/Iweu8fV1VGZPM0fHL/8O5y4f9py5ppdLDow2ewH3zYZnTQsOrZ+kJfyyUzIi4ep0Y6MsYnGWkUnXwxK7PLvU8vl/mhbbvHCP4hfaCzUEwuhO3MRhBdM5Nuagk4emg21GtmDBlH7XHgiHjKwWcnyLiGm4A/KGT0i71Ay6Dk21uEgt7lBLpGXUZnndP2cqun02GQ+7xVaYtXBVkQFwPs2v+6xhX5aSbTfeOpHVPwXH9lmDl388yk5y3cbO9XeznIj3GWpGlZEnQJVKUhTVOJLXr2zpGpF47nMq+z1vOW8UmhVVXtMzrNqppOVmZmluYKVo2/Vgn9mMG2bulX245Zbk042lKcnE9nQb0QIVsypcXQhD6+NuAVPDaXoqLIrvUbaIrtp79W5srQW2gpdTYYpOQvFrjOwRfVCyGzdDASw341Jj1Px/nwtq2XFku0KZ52LKV6iVANFeU1cmL0SF0S0w9Y9pobJGuZtQ9azVSt6RNc0XVtE8DxSzjkj5ft2MFZ2ZuZV/vOd0Q88V7w7ytttefZdPYWMkPG4j7KFPZPGgG9I3j/iVqOXbDvLK90a510w1ACARRjsdW16qbW0Df1pFQasm1ha/vy1NMo5vrFq/P3daKZ+oZr7qn9mYQf2pMlj573DVwf0Ey5zMlpKGXVfGm7Gv47MZIXh3lxyo1bqTORzu62KhJcsfwrJB6P04g9a6aKm1wSM/gIVqNEii1UAAA==",
+  "olean_digest": "5d1ff257b3862bfc9b7df40fddef42a2e3507ac5515e7ebcaa43316e03e3016c",
+  "whole_proof": false,
+  "axioms": null,
+  "final": false
+}
